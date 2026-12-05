@@ -1,7 +1,7 @@
 {
   "name": "SoundCloud",
   "safe_name": "soundcloud",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Audion Community",
   "description": "Search SoundCloud tracks, albums, and artists and stream full progressive/HLS audio via Audion stream and metadata providers.",
   "type": "js",
@@ -11,6 +11,8 @@
     "storage:local",
     "player:control"
   ],
+  "icon": "soundcloud.png",
+  "icon_url": null,
   "category": "streaming",
   "tags": [
     "soundcloud",
